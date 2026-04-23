@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportyStyle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay">
+      <h1 class="logo">SportyStyle</h1>
+<p class="slogan">Entrena con estilo • Compra con seguridad</p>
+
+      <div class="auth-box">
+<button id="loginBtn" onclick="iniciarSesion()">Iniciar sesión</button>
+<button id="logoutBtn" onclick="cerrarSesion()">Cerrar sesión</button>
+        <p id="welcomeMsg">Usuario no autenticado</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="beneficios">
+      <div class="beneficio">
+        <h3>Compra segura</h3>
+        <p>Navegación protegida y validaciones básicas en el proceso de compra.</p>
+      </div>
+      <div class="beneficio">
+        <h3>Carrito persistente</h3>
+        <p>Los productos se mantienen durante la sesión usando Session Storage.</p>
+      </div>
+      <div class="beneficio">
+        <h3>Pago simulado</h3>
+        <p>Formulario simple con validaciones de nombre, correo, dirección y teléfono.</p>
+      </div>
+    </section>
+
+    <section class="seccion-productos">
+      <div class="titulo-seccion">
+        <h2>Productos destacados</h2>
+        <span class="badge">3 productos</span>
+      </div>
+
+      <div class="productos">
+        <div class="card">
+          <img src="img/camiseta.jpg" alt="Camiseta deportiva" />
+          <h3>Camiseta deportiva</h3>
+          <p>Ideal para entrenamiento y running.</p>
+          <p class="precio">$14.990</p>
+          <button onclick="agregarAlCarrito('Camiseta deportiva', 14990)">Agregar al carrito</button>
+        </div>
+
+        <div class="card">
+          <img src="img/pantalon.jpg" alt="Pantalón deportivo" />
+          <h3>Pantalón deportivo</h3>
+          <p>Comodidad y elasticidad para todo movimiento.</p>
+          <p class="precio">$19.990</p>
+          <button onclick="agregarAlCarrito('Pantalón deportivo', 19990)">Agregar al carrito</button>
+        </div>
+
+        <div class="card">
+          <img src="img/accesorio.jpg" alt="Accesorio deportivo" />
+          <h3>Accesorio deportivo</h3>
+          <p>Complemento útil para tus rutinas.</p>
+          <p class="precio">$9.990</p>
+          <button onclick="agregarAlCarrito('Accesorio deportivo', 9990)">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="paneles">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Carrito de compras</h2>
+          <span id="contadorCarrito" class="contador">0</span>
+        </div>
+
+        <div id="carrito"></div>
+        <p id="total"></p>
+      </div>
+
+      <div class="panel">
+        <h2>Formulario de pago simulado</h2>
+        <form id="formPago">
+          <input type="text" id="nombre" placeholder="Nombre completo" />
+          <input type="text" id="direccion" placeholder="Dirección de envío" />
+          <input type="text" id="correo" placeholder="Correo electrónico" />
+          <input type="text" id="telefono" placeholder="Teléfono" />
+          <button type="submit">Finalizar compra</button>
+        </form>
+        <p id="mensajeCompra"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SportyStyle - Mini aplicación web para simulación de compra segura</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
